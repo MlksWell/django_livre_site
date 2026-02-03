@@ -1,0 +1,26 @@
+{
+  "name": "django_livre_site",
+  "version": "1.0.0",
+  "description": "Landing page do filme Django Livre",
+  "main": "index.js",
+  "scripts": {
+    "dev": "gulp watch",
+    "build": "gulp",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MlksWell/django_livre_site.git"
+  },
+  "keywords": ["django", "tarantino", "landing-page", "western"],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.95.0"
+  }
+}

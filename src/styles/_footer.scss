@@ -1,0 +1,97 @@
+@use 'variaveis';
+
+.footer {
+    padding: 5.6vw 8px;
+    background-color: #000;
+    border-top: 3px solid variaveis.$corTextoSecundario;
+
+    &__container {
+        max-width: 1024px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    &__logo {
+        width: 120px;
+        margin: 0 auto 20px;
+        filter: brightness(0.8);
+    }
+
+    &__links {
+        margin-bottom: 32px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+
+        &__item {
+            display: inline-block;
+
+            a {
+                text-decoration: none;
+                padding: 8px 16px;
+                display: block;
+                color: variaveis.$corTextoPrincipal;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: variaveis.$corDestaque;
+                }
+            }
+        }
+    }
+
+    &__social {
+        margin-bottom: 32px;
+
+        h4 {
+            color: variaveis.$corTextoPrincipal;
+            margin-bottom: 16px;
+            font-size: 1.2rem;
+        }
+
+        &__links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+
+            a {
+                color: variaveis.$corTextoPrincipal;
+                font-size: 1.8rem;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    color: variaveis.$corDestaque;
+                }
+            }
+        }
+    }
+
+    &__rating {
+        margin-bottom: 24px;
+
+        img {
+            height: 60px;
+            margin-bottom: 12px;
+        }
+
+        .text {
+            color: variaveis.$corTextoPrincipal;
+        }
+    }
+
+    p {
+        margin-bottom: 16px;
+        color: variaveis.$corTextoPrincipal;
+        font-size: 0.9rem;
+        line-height: 1.6;
+
+        &:last-child {
+            margin-bottom: 0;
+            font-size: 0.8rem;
+            color: rgba(variaveis.$corTextoPrincipal, 0.7);
+        }
+    }
+}

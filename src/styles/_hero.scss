@@ -1,0 +1,133 @@
+@use 'variaveis';
+
+.hero {
+    padding: 5.6vw;
+    min-height: 100vh;
+    background-image: url(../images/hero/django_desktop.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to right,
+                rgba(variaveis.$corDeFundo, 0.9) 0%,
+                rgba(variaveis.$corDeFundo, 0.7) 50%,
+                rgba(variaveis.$corDeFundo, 0.3) 100%);
+        z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+        background-image: url(../images/hero/django_mobile.jpg);
+        padding-top: calc(50vw + 25px);
+        background-size: cover;
+        background-position: top center;
+    }
+
+    &__content {
+        max-width: 650px;
+        position: relative;
+        z-index: 2;
+
+        &__branding {
+            margin-bottom: 32px;
+
+            .title--big {
+                font-size: 5rem;
+                line-height: 1.1;
+                margin-bottom: 16px;
+                text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+
+                @media (max-width: 768px) {
+                    font-size: 3rem;
+                }
+            }
+
+            .text--big {
+                font-size: 1.5rem;
+                color: variaveis.$corDestaque;
+                font-weight: 300;
+
+                @media (max-width: 768px) {
+                    font-size: 1.2rem;
+                }
+            }
+        }
+
+        &__info {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+
+            .info-item {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+
+                i {
+                    color: variaveis.$corDestaque;
+                    font-size: 1.2rem;
+                }
+
+                .text {
+                    font-size: 1.1rem;
+                    font-weight: 600;
+                }
+            }
+        }
+
+        &__description {
+            margin-bottom: 40px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            max-width: 600px;
+
+            @media (max-width: 768px) {
+                font-size: 1rem;
+            }
+        }
+
+        &__buttons {
+            display: flex;
+            gap: 20px;
+
+            @media (max-width: 768px) {
+                flex-direction: column;
+            }
+
+            .button {
+                padding: 18px 32px;
+                font-size: 1.1rem;
+                border-radius: 4px;
+                max-width: 250px;
+
+                i {
+                    margin-right: 12px;
+                }
+
+                &--trailer {
+                    background-color: variaveis.$corDeFundoBotaoPrimario;
+                    border-color: variaveis.$corDeFundoBotaoPrimario;
+
+                    &:hover {
+                        background-color: lighten(variaveis.$corDeFundoBotaoPrimario, 10%);
+                    }
+                }
+
+                @media (max-width: 768px) {
+                    max-width: 100%;
+                    padding: 16px 24px;
+                }
+            }
+        }
+    }
+}

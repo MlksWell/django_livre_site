@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Livre | Quentin Tarantino</title>
+    <link rel="stylesheet" href="dist/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="./dist/images/logo/django_logo.png">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <h1>
+                <img class="header__logo" src="./dist/images/logo/django_logo.png" alt="Django Livre">
+            </h1>
+            <ul class="header__links">
+                <li class="header__links__item">
+                    <a href="#characters" class="button button--secondary">
+                        <i class="fas fa-users"></i> Personagens
+                    </a>
+                </li>
+                <li class="header__links__item">
+                    <a href="#trailer" class="button button--secondary">
+                        <i class="fas fa-play"></i> Trailer
+                    </a>
+                </li>
+                <li class="header__links__item">
+                    <a href="#curiosities" class="button button--dark">
+                        <i class="fas fa-question-circle"></i> Curiosidades
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__content">
+            <div class="hero__content__branding">
+                <h1 class="title--big">DJANGO <span class="highlight">LIVRE</span></h1>
+                <p class="text--big">A vingança é um prato que se serve frio</p>
+            </div>
+
+            <div class="hero__content__info">
+                <div class="info-item">
+                    <i class="fas fa-star"></i>
+                    <span class="text">8.4/10 IMDb</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-trophy"></i>
+                    <span class="text">2 Oscars</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span class="text">165 min</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-calendar"></i>
+                    <span class="text">2012</span>
+                </div>
+            </div>
+
+            <p class="hero__content__description text">
+                Um escravo liberto e um caçador de recompensas alemão embarcam em uma missão para
+                resgatar a esposa de Django das garras do cruel proprietário de uma plantação.
+            </p>
+
+            <div class="hero__content__buttons">
+                <button class="button button--trailer">
+                    <i class="fas fa-play"></i> Assistir Trailer
+                </button>
+                <button class="button button--secondary">
+                    <i class="fas fa-plus"></i> Minha Lista
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Characters Section -->
+    <section class="characters" id="characters">
+        <h2 class="title">Personagens</h2>
+        <p class="text--big" style="text-align: center; margin-bottom: 40px;">
+            Conheça os personagens marcantes deste clássico moderno
+        </p>
+    
+        <nav class="characters__tabs">
+            <button data-tab-button="principais" class="characters__tabs__button characters__tabs__button--is-active">
+                <i class="fas fa-star"></i> Principais
+            </button>
+            <button data-tab-button="coadjuvantes" class="characters__tabs__button">
+                <i class="fas fa-user-friends"></i> Coadjuvantes
+            </button>
+            <button data-tab-button="viloes" class="characters__tabs__button">
+                <i class="fas fa-skull-crossbones"></i> Vilões
+            </button>
+        </nav>
+    
+        <!-- Aba: Personagens Principais -->
+        <ul data-tab-id="principais" class="characters__list characters__list--is-active">
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/django.jpg" alt="Django">
+                <div class="character-info">
+                    <h4 class="title--small">Django</h4>
+                    <p class="text">Jamie Foxx</p>
+                    <p class="text--small">Um escravo liberto que se torna caçador de recompensas para resgatar sua esposa.
+                    </p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/schultz.jpg" alt="Dr. King Schultz">
+                <div class="character-info">
+                    <h4 class="title--small">Dr. King Schultz</h4>
+                    <p class="text">Christoph Waltz</p>
+                    <p class="text--small">Um caçador de recompensas alemão excêntrico que liberta Django.</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/candie.jpg" alt="Calvin Candie">
+                <div class="character-info">
+                    <h4 class="title--small">Calvin Candie</h4>
+                    <p class="text">Leonardo DiCaprio</p>
+                    <p class="text--small">O cruel proprietário da plantação "Candyland".</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/broomhilda.jpg" alt="Broomhilda">
+                <div class="character-info">
+                    <h4 class="title--small">Broomhilda</h4>
+                    <p class="text">Kerry Washington</p>
+                    <p class="text--small">Esposa de Django, mantida escrava por Calvin Candie.</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/stephen.jpg" alt="Stephen">
+                <div class="character-info">
+                    <h4 class="title--small">Stephen</h4>
+                    <p class="text">Samuel L. Jackson</p>
+                    <p class="text--small">O leal e cruel supervisor da plantação Candyland.</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/brittle.jpg" alt="Big Daddy Brittle">
+                <div class="character-info">
+                    <h4 class="title--small">Big Daddy Brittle</h4>
+                    <p class="text">Bruce Dern</p>
+                    <p class="text--small">Proprietário da primeira plantação onde Django trabalhou.</p>
+                </div>
+            </li>
+        </ul>
+    
+        <!-- Aba: Coadjuvantes -->
+        <ul data-tab-id="coadjuvantes" class="characters__list">
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante1.jpg" alt="Butch Pooch">
+                <div class="character-info">
+                    <h4 class="title--small">Butch Pooch</h4>
+                    <p class="text">James Remar</p>
+                    <p class="text--small">Guarda-costas de Calvin Candie</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante2.jpg" alt="Leonide Moguy">
+                <div class="character-info">
+                    <h4 class="title--small">Leonide Moguy</h4>
+                    <p class="text">Dennis Christopher</p>
+                    <p class="text--small">Advogado de Calvin Candie</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante3.jpg" alt="Rogelio">
+                <div class="character-info">
+                    <h4 class="title--small">Rogelio</h4>
+                    <p class="text">Ned Bellamy</p>
+                    <p class="text--small">Capataz da plantação</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante4.jpg" alt="Big John Brittle">
+                <div class="character-info">
+                    <h4 class="title--small">Big John Brittle</h4>
+                    <p class="text">M. C. Gainey</p>
+                    <p class="text--small">Irmão de Big Daddy Brittle</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante5.jpg" alt="Tracker">
+                <div class="character-info">
+                    <h4 class="title--small">Tracker</h4>
+                    <p class="text">Ato Essandoh</p>
+                    <p class="text--small">Escravo que caça outros escravos fugitivos</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/coadjuvante6.jpg" alt="Cora">
+                <div class="character-info">
+                    <h4 class="title--small">Cora</h4>
+                    <p class="text">Dana Gourrier</p>
+                    <p class="text--small">Governanta de Candyland</p>
+                </div>
+            </li>
+        </ul>
+    
+        <!-- Aba: Vilões -->
+        <ul data-tab-id="viloes" class="characters__list">
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao1.jpg" alt="Billy Crash">
+                <div class="character-info">
+                    <h4 class="title--small">Billy Crash</h4>
+                    <p class="text">Walton Goggins</p>
+                    <p class="text--small">Treinador de escravos para brigas</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao2.jpg" alt="Ace Speck">
+                <div class="character-info">
+                    <h4 class="title--small">Ace Speck</h4>
+                    <p class="text">James Russo</p>
+                    <p class="text--small">Irmão dos irmãos Speck</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao3.jpg" alt="Dickie Speck">
+                <div class="character-info">
+                    <h4 class="title--small">Dickie Speck</h4>
+                    <p class="text">Michael Parks</p>
+                    <p class="text--small">Proprietário de escravos</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao4.jpg" alt="Little Raj">
+                <div class="character-info">
+                    <h4 class="title--small">Little Raj</h4>
+                    <p class="text">Sammi Rotibi</p>
+                    <p class="text--small">Proprietário do "combate de mandingas"</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao5.jpg" alt="Sheriff Gus">
+                <div class="character-info">
+                    <h4 class="title--small">Sheriff Gus</h4>
+                    <p class="text">Russ Tamblyn</p>
+                    <p class="text--small">Xerife corrupto de Greenville</p>
+                </div>
+            </li>
+            <li class="characters__list__item">
+                <img src="./dist/images/characters/vilao6.jpg" alt="Ellis">
+                <div class="character-info">
+                    <h4 class="title--small">Ellis</h4>
+                    <p class="text">Tom Wopat</p>
+                    <p class="text--small">Ajudante de Big Daddy Brittle</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+        <!-- Info Section -->
+    <section class="info" id="info">
+        <h2 class="title">Sobre o Filme</h2>
+        <div class="info__items">
+            <div class="info__item">
+                <i class="fas fa-award fa-3x"></i>
+                <h3 class="title--small">2 Oscars</h3>
+                <p class="text">Melhor Ator Coadjuvante (Christoph Waltz)<br>e Melhor Roteiro Original</p>
+            </div>
+            <div class="info__item">
+                <i class="fas fa-film fa-3x"></i>
+                <h3 class="title--small">Quentin Tarantino</h3>
+                <p class="text">Diretor e Roteirista<br>8º filme da carreira</p>
+            </div>
+            <div class="info__item">
+                <i class="fas fa-calendar-alt fa-3x"></i>
+                <h3 class="title--small">2012</h3>
+                <p class="text">Lançamento mundial<br>25 de dezembro (EUA)</p>
+            </div>
+            <div class="info__item">
+                <i class="fas fa-money-bill-wave fa-3x"></i>
+                <h3 class="title--small">US$ 425 Mi</h3>
+                <p class="text">Bilheteria mundial<br>Orçamento: US$ 100 Mi</p>
+            </div>
+        </div>
+    </section>
+    <!-- Watch Section (Trailer & Scenes) -->
+    <section class="watch" id="trailer">
+        <h2 class="title">Trailer e Cenas</h2>
+        <p class="text--big">
+            Assista ao trailer oficial e confira algumas das cenas mais marcantes
+            deste clássico moderno do cinema.
+        </p>
+    
+        <div class="watch__container">
+            <iframe src="https://www.youtube.com/embed/tivv135aGbc" title="Django Livre - Trailer Oficial" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    
+                <div class="watch__scenes">
+                    <div class="watch__scenes__item">
+                        <img src="./dist/images/scenes/scene1.jpg" alt="Django montado">
+                        <div class="watch__scenes__item__title">
+                            <h4>Django monta pela primeira vez</h4>
+                            <p class="text--small">O momento icônico onde Django ganha sua liberdade e um cavalo</p>
+                        </div>
+                    </div>
+                    <div class="watch__scenes__item">
+                        <img src="./dist/images/scenes/scene2.jpg" alt="Schultz apresenta Django">
+                        <div class="watch__scenes__item__title">
+                            <h4>"Este é Django, meu sócio"</h4>
+                            <p class="text--small">Dr. King Schultz apresenta Django como seu parceiro de negócios</p>
+                        </div>
+                    </div>
+                    <div class="watch__scenes__item">
+                        <img src="./dist/images/scenes/scene3.jpg" alt="Candie corta a mão">
+                        <div class="watch__scenes__item__title">
+                            <h4>Candie corta a própria mão</h4>
+                            <p class="text--small">Cena onde DiCaprio realmente se cortou durante as filmagens</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section (Curiosidades) -->
+    <section class="faq" id="curiosities">
+        <h2 class="title">Curiosidades</h2>
+        <ul class="faq__questions">
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Por que o filme gerou tanta polêmica?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Django Livre gerou controvérsia por seu uso extensivo da palavra "nigger"
+                    (mais de 100 vezes) e por retratar a escravidão de forma violenta e explícita.
+                    Tarantino defendeu sua abordagem como necessária para contar a história
+                    de forma autêntica.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Christoph Waltz quase recusou o papel?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Sim! Waltz inicialmente recusou o papel do Dr. King Schultz porque achou
+                    que não conseguiria fazer justiça ao sotaque alemão. Tarantino insistiu
+                    e Waltz acabou ganhando seu segundo Oscar pelo papel.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    DiCaprio se cortou de verdade na cena da mesa?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Sim! Na cena em que Calvin Candie bate a mão na mesa e se corta com
+                    um caco de vidro, Leonardo DiCaprio realmente se cortou, mas continuou
+                    atuando. Tarantino gostou tanto da reação genuína que manteve a cena.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Quais são as referências a filmes spaghetti western?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    O filme é uma homenagem aos spaghetti westerns, especialmente "Django"
+                    (1966) de Sergio Corbucci. A trilha sonora inclui músicas de Ennio Morricone,
+                    e vários elementos visuais são referências diretas a clássicos do gênero.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Quantos Oscars o filme ganhou?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Django Livre ganhou 2 Oscars: Melhor Ator Coadjuvante para Christoph Waltz
+                    e Melhor Roteiro Original para Quentin Tarantino. Foi indicado a mais 3
+                    categorias, incluindo Melhor Filme.
+                </div>
+            </li>
+        </ul>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <img class="footer__logo" src="./dist/images/logo/django_logo.png" alt="Django Livre">
+    
+            <div class="footer__rating">
+                <div class="text">Classificação: <strong>18 anos</strong></div>
+                <div class="text">Violência extrema, linguagem ofensiva, conteúdo sexual</div>
+            </div>
+    
+            <div class="footer__social">
+                <h4>Siga nas redes sociais</h4>
+                <div class="footer__social__links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+    
+            <ul class="footer__links">
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Política de Privacidade</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Termos de Uso</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Avisos Legais</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Cookies</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Anúncios</a>
+                </li>
+            </ul>
+    
+            <p class="text--small">
+                Django Livre é uma produção da Columbia Pictures e The Weinstein Company.
+            </p>
+            <p class="text--small">
+                © 2012 - 2026 Columbia Pictures Industries, Inc. Todos os direitos reservados.
+            </p>
+            <p class="text--small">
+                Este site é apenas para fins educacionais. Não afiliado à Columbia Pictures ou Quentin Tarantino.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="./dist/js/main.js"></script>
+</body>
+
+</html>
